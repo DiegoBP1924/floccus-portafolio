@@ -1,0 +1,11 @@
+#REDES_VIDEO .filmcard[hidden] {
+  display: none;
+}
+
+#REDES_VIDEO .filmbar .filmcount {
+  margin: 0 0 .35em;
+  color: #b8cbd3;
+  font-size: clamp(11px, .9cqw, 13px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .065em;
+}

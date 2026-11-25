@@ -1,0 +1,15 @@
+#WHATSAPP .spoki > figure img {
+  transform: scale(1.13);
+  transform-origin: 50% 75%;
+}
+#WHATSAPP .spoki > figure figcaption {
+  margin-top: clamp(8px, 1.4cqw, 20px);
+}
+#CALENDARIOS .monthly-track [data-slot="0"] img {
+  transform: scale(1.14);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #CALENDARIOS .monthly-track img {
+    transition: transform 430ms cubic-bezier(.22,.82,.27,1.16);
+  }
+}

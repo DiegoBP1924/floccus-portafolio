@@ -1,0 +1,35 @@
+/* El degradado de la apertura termina y vuelve a empezar en el mismo azul. */
+#EVOLUCION {
+  background-color:#071323;
+  background-image:
+    linear-gradient(180deg,#071323 0%,transparent 21%,transparent 77%,#071323 100%),
+    radial-gradient(ellipse at 53% 44%,#1d3348,#0d1e32 54%,#071323 84%);
+}
+#EVOLUCION .edition .stack a {
+  width:76%;height:90%;left:7%;top:2%;
+  transform:rotate(calc(-3deg - 2.5deg * var(--solitaire-open,1)));
+  transform-origin:50% 90%;
+}
+#EVOLUCION .edition .stack a:nth-child(2) {
+  left:11.5%;top:4.5%;transform:rotate(-.8deg);
+}
+#EVOLUCION .edition .stack a:last-child {
+  left:16%;top:7%;width:78%;height:90%;
+  transform:rotate(calc(2deg + 1.8deg * var(--solitaire-open,1)));
+}
+#EVOLUCION .edition .stack img {object-position:center}
+#BLACK_VIDEOS .set .projection,#BLACK_VIDEOS .set>img {transition:none}
+#BLACK_VIDEOS .promote26:focus-visible {outline:3px solid white;outline-offset:-4px}
+#BLACK_VIDEOS .cambio-plano {
+  position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden;
+  mask-size:230% 100%;mask-repeat:no-repeat;
+  mask-image:linear-gradient(to right,#000 44%,transparent 52%);
+}
+#BLACK_VIDEOS .cambio-plano.desde-izquierda {
+  mask-image:linear-gradient(to left,#000 44%,transparent 52%);
+}
+#BLACK_VIDEOS .cambio-plano>img {display:block;width:100%;height:100%}
+#BLACK_VIDEOS .cambio-plano .fotograma {
+  position:absolute;display:block;object-fit:contain;background:#05090e;
+}
+@media print {#BLACK_VIDEOS .cambio-plano {display:none}}

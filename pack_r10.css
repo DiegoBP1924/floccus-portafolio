@@ -1,0 +1,72 @@
+.shipping-proof {
+  background: #fff;
+  color: #123341;
+  padding-block: clamp(38px, 4.5cqw, 68px);
+}
+.shipping-proof .shipping-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .84fr);
+  align-items: end;
+  column-gap: 7%;
+  margin-bottom: clamp(20px, 2.5cqw, 36px);
+}
+.shipping-lead h2 {
+  max-width: 13ch;
+  font-size: clamp(43px, 5.6cqw, 80px);
+  line-height: .98;
+}
+.shipping-lead p {
+  font-size: clamp(15px, 1.33cqw, 19px);
+  line-height: 1.52;
+  text-wrap: pretty;
+}
+.shipping-prepress {
+  display: grid;
+  grid-template-columns: 1.53fr 1fr;
+  align-items: end;
+  column-gap: 7%;
+  margin-bottom: clamp(18px, 2.2cqw, 32px);
+}
+.shipping-prepress > figure:first-child {
+  border-block-start: 1px solid #bfd2d5;
+  padding-block-start: clamp(8px,1cqw,16px);
+}
+.shipping-prepress img,
+.shipping-prepress svg {
+  width: 100%;
+  height: clamp(200px,22.2cqw,311px);
+  object-fit: contain;
+}
+.shipping-prepress svg {filter: drop-shadow(0 11px 8px #3c31211b)}
+.shipping-volume figcaption {text-align: center}
+.shipping-photos {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: clamp(8px, 1.6cqw, 24px);
+}
+.shipping-photos a {display: block; overflow: hidden}
+.shipping-photos img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.95;
+  object-fit: cover;
+  object-position: 50% 55%;
+}
+#PACKAGING_MOCKUP .shipping-photos img {
+  aspect-ratio: 1.68;
+  object-position: 50% 56%;
+}
+.shipping-proof figcaption {
+  font-size: clamp(12px, 1.03cqw, 15px);
+  line-height: 1.4;
+  color: #3b5660;
+}
+@media(max-width:700px) {
+  .shipping-proof .shipping-lead {grid-template-columns: 1fr; gap: 14px}
+  .shipping-prepress {grid-template-columns: 1.55fr 1fr; gap: 4%; align-items: end}
+  .shipping-prepress img, .shipping-prepress svg {height: clamp(95px, 24cqw, 170px)}
+  .shipping-photos {gap: 8px}
+  .shipping-photos img, #PACKAGING_MOCKUP .shipping-photos img {aspect-ratio: 1.2}
+  .shipping-proof .folio {margin-bottom: .7em}
+  .shipping-proof figcaption {font-size: 12px}
+}

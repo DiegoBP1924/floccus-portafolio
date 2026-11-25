@@ -1,0 +1,52 @@
+#ADVIENTO .advent-story {
+  position: relative;
+  width: min(100%, 172px);
+  justify-self: center;
+  line-height: 0;
+}
+#ADVIENTO .advent-story img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+#ADVIENTO .advent-motion {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgb(255 255 255 / 50%);
+  border-radius: 50%;
+  color: white;
+  background: rgb(10 27 51 / 85%);
+  cursor: pointer;
+}
+#ADVIENTO .advent-motion[hidden] { display: none; }
+#ADVIENTO .advent-motion::before {
+  content: "";
+  width: 8px;
+  height: 10px;
+  box-sizing: border-box;
+  border-inline: 3px solid currentColor;
+}
+#ADVIENTO .advent-motion[data-still]::before {
+  width: 0;
+  height: 0;
+  border: solid transparent;
+  border-width: 5px 0 5px 8px;
+  border-left-color: currentColor;
+}
+#ADVIENTO .advent-motion:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+@media (hover: hover) {
+  #ADVIENTO .advent-story:not(:hover):not(:focus-within) .advent-motion { opacity: 0; }
+}
+#CAMPANA_MADRE .albumboard > .ig {
+  box-shadow: 0 4px 9px -5px rgb(49 43 31 / 30%),
+              4px 20px 29px -13px rgb(53 44 33 / 30%),
+              8px 46px 30px -25px rgb(52 44 33 / 57%);
+}
+@media print {
+  #ADVIENTO .advent-story .advent-motion { display: none; }
+}

@@ -1,0 +1,209 @@
+/* Each scene takes its colours and perspective from the work it presents. */
+#ADVIENTO {
+  color:#0f3946;
+  background:linear-gradient(125deg,#f9fcfa 7%,#e3f2f3 63%,#c9e2e7);
+}
+#ADVIENTO .advent {max-width:1200px;gap:6%;align-items:center}
+#ADVIENTO .adventfeed {
+  position:relative;
+  width:100%;max-width:none;
+  padding:clamp(16px,2.1cqw,32px);
+  color:white;
+  background:linear-gradient(147deg,#214855,#0c2d3b 74%);
+  box-shadow:0 20px 52px -34px #163843;
+}
+#ADVIENTO .profilebox {border-radius:9px;border:1px solid #7295a1;max-width:345px;margin:auto}
+#ADVIENTO .dayranges,#ADVIENTO .adventfeed .note {max-width:345px;margin-inline:auto}
+#ADVIENTO .adventfeed .note{color:#d5e5e9}
+#ADVIENTO .dayranges {justify-content:space-between}
+#ADVIENTO .dayranges button {min-height:43px}
+#ADVIENTO .promos figure {width:32%;transform-origin:center 90%}
+#ADVIENTO .promos {padding:5% 1% 0}
+#ADVIENTO .promos figure+figure {margin-left:-4%}
+#ADVIENTO .promos figure:first-child {translate:calc(-6px - var(--advent-open,1)*7px) 3px}
+#ADVIENTO .promos figure:last-child {translate:calc(6px + var(--advent-open,1)*7px) 3px}
+#ADVIENTO .promos img {box-shadow:0 14px 28px -9px #16333d60}
+#ADVIENTO .greeting {padding:2.6% 0 0;grid-template-columns:1fr 1fr}
+
+#CAMPANA_8_MARZO {background:#fbf6f9;color:#341f37;--accent:#8b2063}
+#CAMPANA_8_MARZO .marchboard {position:relative}
+#CAMPANA_8_MARZO .marchfilm video {box-shadow:0 16px 40px -21px #3b103d90}
+#CAMPANA_8_MARZO .marchdetail {align-items:center}
+#CAMPANA_8_MARZO .marchdetail img {box-shadow:0 13px 30px -22px #491c43aa}
+
+#CAMPANA_MADRE {
+  background:radial-gradient(ellipse at 82% 44%,#e3e3d7 0%,#eae8de 30%,#f6f3e8 67%);
+  color:#243c33;
+}
+#CAMPANA_MADRE .six {isolation:isolate}
+#CAMPANA_MADRE .six a {
+  padding:.8%;box-shadow:0 1px 1px #3c393725,0 12px 20px -5px #4d4a3b42;
+  outline-offset:3px;transition:transform .3s ease,box-shadow .3s;
+}
+#CAMPANA_MADRE .six a:nth-child(2){transform:rotate(-4deg)}
+#CAMPANA_MADRE .six a:nth-child(3){transform:rotate(5deg)}
+#CAMPANA_MADRE .six a:nth-child(4){transform:rotate(-7deg)}
+#CAMPANA_MADRE .six a:nth-child(5){transform:rotate(1deg)}
+#CAMPANA_MADRE .six a:nth-child(6){transform:rotate(7deg)}
+#CAMPANA_MADRE .ig {box-shadow:0 22px 30px -22px #15241d99}
+#CAMPANA_MADRE .navalbum button {min-height:44px}
+@media(hover:hover){
+  #CAMPANA_MADRE .six a:hover,#CAMPANA_MADRE .six a:focus-visible {
+    z-index:7;transform:translateY(-3%) rotate(0deg) scale(1.025);
+    box-shadow:0 16px 26px -5px #4d4a3b5c;
+  }
+}
+
+#REDES_VIDEO {
+  --accent:#9ce7ed;
+  background:#081824;
+  color:#f6f9f8;
+}
+#REDES_VIDEO::before {
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 52% 74%,#3160718c 0,transparent 48%),
+             linear-gradient(125deg,#08151f 18%,#102c38 52%,#071520 88%);
+}
+#REDES_VIDEO .deck {perspective:1300px}
+#REDES_VIDEO .deck::before {
+  content:"";position:absolute;left:0;right:0;bottom:1%;height:9%;pointer-events:none;
+  background:radial-gradient(ellipse at center,#5ab7c854,#5ab7c814 44%,transparent 68%);
+  filter:blur(8px);z-index:-1;
+}
+#REDES_VIDEO .filmcard {border-radius:5px;padding:2px;background:#71858b;box-shadow:0 24px 42px -18px #000b}
+#REDES_VIDEO .filmcard[data-pos="0"] {background:#eaf6f9;box-shadow:0 2px 2px #478192,0 25px 48px -14px #020b12c4}
+#REDES_VIDEO .filmcard:not([data-pos="0"]) video {filter:brightness(.85) saturate(.86)}
+#REDES_VIDEO .filmbar {padding-top:1.2%;border-top:1px solid #8aabba58}
+
+#SUPERFLOCCUS_VIDEO {
+  --accent:#addeec;
+  background-image:linear-gradient(0deg,#071323 0%,transparent 22%),
+                   linear-gradient(94deg,#070d21eb 6%,#06142588 46%,#08182e1c 72%),
+                   url("arte/panel4-17.png");
+  background-position:center,center,center bottom;
+}
+#SUPERFLOCCUS_VIDEO .sfintro {position:relative;z-index:1}
+#SUPERFLOCCUS_VIDEO .sfmobile {position:relative;isolation:isolate}
+#SUPERFLOCCUS_VIDEO .sfmobile::before,#SUPERFLOCCUS_VIDEO .sfmobile::after {
+  content:"";position:absolute;pointer-events:none;z-index:-1;
+  border:1px solid #9ccde85c;border-radius:50%;width:170%;height:41%;
+  left:-35%;top:29%;transform:rotate(-32deg);
+}
+#SUPERFLOCCUS_VIDEO .sfmobile::after {
+  width:198%;height:54%;left:-49%;top:23%;
+  border-color:#97cde42b;transform:rotate(-32deg);
+}
+#SUPERFLOCCUS_VIDEO .sfmobile .iphone {
+  box-shadow:0 0 0 2px #202731,0 22px 65px #010816cc,0 0 42px -18px #c5eaff;
+}
+#EVOLUCION {
+  background-image:radial-gradient(ellipse at 54% 42%,#1d3348 0%,#0d1e32 50%,#071323 82%);
+}
+#EVOLUCION .editions {column-gap:3%}
+#EVOLUCION .edition h3 {border-top:1px solid #99bbc35c;padding-top:11px;color:#e5f3f6}
+#EVOLUCION .stack a {transform-origin:50% 92%}
+#EVOLUCION .stack a:first-child {transform:rotate(calc(-6deg - var(--solitaire-open,1)*4deg))}
+#EVOLUCION .stack a:last-child {transform:rotate(calc(4deg + var(--solitaire-open,1)*5deg))}
+#FORMATOS {background-color:#071323;background-image:linear-gradient(0deg,#040d16 0%,#0c2032b5 55%,#071323 100%),url("arte/panel4-17.png")}
+
+/* When scroll timelines are unavailable, the open composition is the baseline. */
+@property --solitaire-open {syntax:"<number>";inherits:true;initial-value:1}
+@property --advent-open {syntax:"<number>";inherits:true;initial-value:1}
+@property --lunar-drift {syntax:"<number>";inherits:true;initial-value:0}
+@keyframes floccus-deal {from{--solitaire-open:-.8}to{--solitaire-open:1}}
+@keyframes floccus-offers {from{--advent-open:-1}to{--advent-open:1}}
+@keyframes floccus-orbit {from{--lunar-drift:1}to{--lunar-drift:-1}}
+@supports (animation-timeline:view()){
+  @media(min-width:820px) and (prefers-reduced-motion:no-preference){
+    #EVOLUCION .editions {
+      animation:floccus-deal 1s linear both;
+      animation-timeline:view();animation-range:entry 5% entry 96%;
+    }
+    #ADVIENTO .promos {
+      animation:floccus-offers 1s linear both;
+      animation-timeline:view();animation-range:entry 0% entry 95%;
+    }
+    #SUPERFLOCCUS_VIDEO {view-timeline-name:--floccus-orbit}
+    #SUPERFLOCCUS_VIDEO .sfintro {
+      animation:floccus-orbit 1s linear both;
+      animation-timeline:--floccus-orbit;animation-range:cover;
+    }
+  }
+}
+
+@media(min-width:820px){
+  #ADVIENTO {display:grid;grid-template-columns:.85fr 1.18fr;column-gap:7%;align-items:center;padding-block:5% 3%}
+  #ADVIENTO>.lead {grid-column:2;grid-row:1;display:block;margin:0 0 4%;align-self:end}
+  #ADVIENTO>.lead h2 {font-size:clamp(52px,6.4cqw,91px);letter-spacing:-.077em;line-height:.91;max-width:8.9em;text-wrap:initial}
+  #ADVIENTO>.lead p {margin-top:1.2em;max-width:48ch}
+  #ADVIENTO .advent {display:contents}
+  #ADVIENTO .adventfeed {grid-column:1;grid-row:1/3;max-width:438px}
+  #ADVIENTO .adventright {grid-column:2;grid-row:2;align-self:start}
+  #ADVIENTO .adventtop {grid-template-columns:.68fr 1.25fr;gap:7%}
+  #ADVIENTO .adventtop .iphone {max-width:160px}
+  #ADVIENTO .promos {justify-content:flex-start;padding:5.5% 0 0 3%}
+  #ADVIENTO .promos figure {width:30%}
+  #ADVIENTO .greeting {grid-column:1/-1;margin-top:4%;border-color:#86a9ae}
+  #ADVIENTO .greeting video {max-height:160px;justify-self:end;width:auto}
+
+  #CAMPANA_8_MARZO {padding-inline:0;padding-top:5%;padding-bottom:4%}
+  #CAMPANA_8_MARZO .lead {margin-inline:var(--gutter);grid-template-columns:1.2fr .65fr;align-items:end}
+  #CAMPANA_8_MARZO .lead h2 {font-size:clamp(60px,7.9cqw,110px);letter-spacing:-.078em;max-width:8.5em;line-height:.91}
+  #CAMPANA_8_MARZO .marchboard {display:grid;grid-template-columns:1.8fr .6fr;gap:0;padding-right:var(--gutter);align-items:center}
+  #CAMPANA_8_MARZO .marchleft>figure {width:107%}
+  #CAMPANA_8_MARZO .marchdetail {grid-template-columns:.72fr 1fr;gap:6%;margin-left:7%;padding-top:2%}
+  #CAMPANA_8_MARZO .marchdetail figure {max-width:170px}
+  #CAMPANA_8_MARZO .marchdetail>div {max-width:24em}
+  #CAMPANA_8_MARZO .marchfilm {z-index:1;align-self:end;max-width:222px;justify-self:end;width:82%;margin-bottom:2%}
+  #CAMPANA_8_MARZO .marchfilm video {outline:5px solid #fbf6f9;outline-offset:0}
+
+  #CAMPANA_MADRE {padding-block:4% 4.4%}
+  #CAMPANA_MADRE .lead {display:grid;grid-template-columns:1.15fr 1fr;align-items:end;margin-bottom:2.4%;gap:5%}
+  #CAMPANA_MADRE .lead h2 {font-size:clamp(56px,7.9cqw,110px);letter-spacing:-.088em;line-height:.9}
+  #CAMPANA_MADRE .albumboard {grid-template-columns:.68fr 1.6fr;gap:4%;align-items:center}
+  #CAMPANA_MADRE .ig {max-width:282px;justify-self:start}
+  #CAMPANA_MADRE .six {width:100%;margin-right:0;aspect-ratio:1.69}
+  #CAMPANA_MADRE .six::before {content:"";position:absolute;inset:30% 8% 9%;background:#6f766c2b;filter:blur(38px);border-radius:50%;pointer-events:none}
+  #CAMPANA_MADRE .six a {width:31.5%}
+
+  #REDES_VIDEO {padding:5% 3.5% 4%}
+  #REDES_VIDEO .lead {margin:0 2%;grid-template-columns:1.3fr .72fr;gap:7%;align-items:end}
+  #REDES_VIDEO .lead h2 {font-size:clamp(58px,7.1cqw,98px);letter-spacing:-.08em;line-height:.91}
+  #REDES_VIDEO .deck {height:clamp(420px,42cqw,610px);margin-top:1.2%}
+  #REDES_VIDEO .filmcard {width:clamp(200px,21cqw,292px)}
+  #REDES_VIDEO .filmcard[data-pos="-1"] {--x:-92%;--r:-10deg}
+  #REDES_VIDEO .filmcard[data-pos="1"] {--x:92%;--r:10deg}
+  #REDES_VIDEO .filmcard[data-pos="-2"] {--x:-162%;--r:-17deg}
+  #REDES_VIDEO .filmcard[data-pos="2"] {--x:162%;--r:17deg}
+  #SUPERFLOCCUS_VIDEO {padding-block:6.3% 5.5%}
+  #SUPERFLOCCUS_VIDEO .sfintro h2 {font-size:clamp(94px,12.3cqw,170px);line-height:.8;letter-spacing:-.087em;margin-block:.18em .23em}
+  #SUPERFLOCCUS_VIDEO .sfintro>div>figure {width:64%;max-width:345px;margin-top:4.5%}
+  #SUPERFLOCCUS_VIDEO .sfmobile {width:min(100%,336px);translate:0 calc(var(--lunar-drift,0)*17px)}
+  #EVOLUCION .stack {margin-inline:1%}
+}
+
+@media(max-width:540px){
+  #ADVIENTO .lead h2,#CAMPANA_MADRE .lead h2,#CAMPANA_8_MARZO .lead h2,#REDES_VIDEO .lead h2 {
+    font-size:clamp(41px,11.5cqw,62px);line-height:.94;letter-spacing:-.069em;
+  }
+  #ADVIENTO .adventfeed {width:min(100%,365px);padding:17px}
+  #ADVIENTO .feedscroll {aspect-ratio:1/1.12}
+  #ADVIENTO .advent {gap:25px}
+  #ADVIENTO .adventtop {grid-template-columns:.78fr 1fr}
+  #ADVIENTO .greeting {grid-template-columns:.9fr 1fr;align-items:center;padding-top:5%}
+  #ADVIENTO .greeting .folio {font-size:9px}
+  #ADVIENTO .greeting h3 {font-size:20px}
+  #CAMPANA_8_MARZO .marchleft>figure {margin-inline:-6.9%}
+  #CAMPANA_8_MARZO .marchdetail figure {max-width:140px}
+  #CAMPANA_8_MARZO .marchfilm {padding-top:8px}
+  #CAMPANA_MADRE .albumboard {gap:24px}
+  #CAMPANA_MADRE .ig {width:min(80%,270px)}
+  #CAMPANA_MADRE .six {aspect-ratio:1.52;width:100%;margin:0}
+  #REDES_VIDEO .deck {height:clamp(275px,75cqw,390px)}
+  #REDES_VIDEO .filmbar {padding-top:12px}
+  #SUPERFLOCCUS_VIDEO {padding-block:10% 9%}
+  #SUPERFLOCCUS_VIDEO .sfintro {grid-template-columns:1.07fr .93fr}
+  #SUPERFLOCCUS_VIDEO .sfintro h2 {letter-spacing:-.075em}
+  #SUPERFLOCCUS_VIDEO .sfmobile::after {width:150%;left:-25%}
+  #EVOLUCION .editions {gap:22px 9%}
+}

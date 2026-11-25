@@ -1,0 +1,220 @@
+/* La luz del papel da paso al negro de los vídeos de 2025. */
+#BLACK_2025 {
+  --accent: #ffa7c9;
+  display: grid;
+  grid-template-columns: minmax(0,.79fr) minmax(0,1.21fr);
+  align-items: center;
+  padding: clamp(48px,6cqw,84px) var(--gutter) 28px;
+  color: #fff5f8;
+  background:
+    radial-gradient(ellipse at 78% 44%,#793049 0%,#431a2c 33%,transparent 66%),
+    linear-gradient(145deg,#1c101b 20%,#350b25 70%,#20101a);
+}
+#BLACK_2025 .lead {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  display: block;
+  margin: 0;
+}
+#BLACK_2025 h2 {
+  max-width: 6.8ch;
+  font-size: clamp(58px,7.55cqw,110px);
+  line-height: .88;
+  letter-spacing: -.073em;
+  text-wrap: initial;
+}
+#BLACK_2025 .lead p {
+  margin-top: clamp(22px,2.8cqw,40px);
+  max-width: 33ch;
+  text-wrap: pretty;
+}
+#BLACK_2025 .matte {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  margin: 0 -12% 0 -8%;
+  background: none;
+}
+#BLACK_2025 .matte img {
+  width: 100%;
+  max-height: none;
+  filter: drop-shadow(0 17px 15px #14091665);
+}
+#BLACK_2025 .assetline {
+  grid-column: 1/-1;
+  align-items: center;
+  margin-top: clamp(18px,2cqw,34px);
+  border-color: #ffabcd60;
+}
+#BLACK_2025 .assetline span { display: flex; gap: 1.4em; }
+#BLACK_2025 .assetline a { padding-block: 9px; }
+
+/* El anuncio presenta los tres cortes de producto de la misma campaña. */
+#BLACK_2025_VIDEO {
+  display: grid;
+  grid-template-columns: 1.42fr repeat(3,minmax(0,1fr));
+  grid-template-rows: auto 1fr;
+  align-items: end;
+  gap: clamp(14px,1.65cqw,24px);
+  padding-block: clamp(38px,5.6cqw,78px);
+  background: linear-gradient(152deg,#20101a,#100c13 76%);
+}
+#BLACK_2025_VIDEO .films25 { display: contents; }
+#BLACK_2025_VIDEO .film25head {
+  grid-column: 2/-1;
+  margin: 0 0 10px;
+  align-self: start;
+}
+#BLACK_2025_VIDEO .film25head h3,
+#BLACK_VIDEOS .scenehead h3,
+#CARRUSEL .scenehead h3 {
+  font-size: clamp(30px,4.15cqw,59px);
+  line-height: .99;
+  letter-spacing: -.061em;
+}
+#BLACK_2025_VIDEO .film25head p { max-width: 54ch; }
+#BLACK_2025_VIDEO .films25 figure:first-child { grid-column: 1; grid-row: 1/3; }
+#BLACK_2025_VIDEO .films25 figure:not(:first-child) { grid-row: 2; }
+#BLACK_2025_VIDEO video { box-shadow: 0 12px 32px #05020664; }
+#BLACK_2025_VIDEO figcaption { color: #ffcadc; }
+
+/* El arte principal abre 2026 a sangre. Su propio titular ya ocupa la imagen. */
+#BLACK_WEEK {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 clamp(30px,4cqw,56px);
+  border: 0;
+  background: #05121a;
+}
+#BLACK_WEEK > figure { order: -1; margin: 0; background: #031014; }
+#BLACK_WEEK > figure a { display: block; }
+#BLACK_WEEK > figure img { display: block; width: 100%; max-height: none; }
+#BLACK_WEEK .lead {
+  margin: clamp(32px,4cqw,58px) var(--gutter) clamp(18px,2cqw,29px);
+  align-items: center;
+}
+#BLACK_WEEK .lead h2 { font-size: clamp(44px,5.9cqw,84px); }
+#BLACK_WEEK .assetline { margin-inline: var(--gutter); border-color: #47e3e84d; }
+
+/* La cubierta, la oferta y el calendario se leen de frente. */
+#GUANTES_FORMATOS {
+  background:
+    radial-gradient(ellipse at 75% 30%,#0a303c 0%,transparent 55%),
+    #071721;
+}
+#GUANTES_FORMATOS .threeparts { align-items: end; gap: clamp(10px,2.2cqw,32px); }
+#GUANTES_FORMATOS .threeparts a {
+  display: grid;
+  justify-items: center;
+  border-bottom: 2px solid #52cbd2;
+}
+#GUANTES_FORMATOS .threeparts img {
+  max-height: clamp(250px,30cqw,420px);
+  filter: drop-shadow(0 12px 12px #01050a66);
+}
+#GUANTES_FORMATOS .threeparts figcaption { border: 0; }
+#GUANTES_FORMATOS .channelstrip {
+  margin-top: clamp(22px,3.1cqw,46px);
+  border-top: 1px solid #8acab83d;
+}
+
+#CARRUSEL {
+  background: #040f1c;
+  padding-top: clamp(35px,3.75cqw,54px);
+}
+#CARRUSEL .scenehead { margin-bottom: clamp(16px,1.6cqw,24px); }
+#CARRUSEL .weekfoot { margin-top: 14px; }
+#CARRUSEL .weekdays {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr 3fr 2fr 2fr 2fr;
+  gap: 5px;
+}
+#CARRUSEL .weekdays button {
+  min-height: 44px;
+  padding: 4px 1px;
+  border-bottom: 1px solid #83a8b65e;
+  border-radius: 0;
+  text-align: left;
+}
+#CARRUSEL .weekdays button[aria-pressed="true"] { border-color: #66e8f2; }
+#CARRUSEL .weekstate { display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
+#CARRUSEL .weekstate .postlabel { order: 2; color: #a6f5f6; }
+#CARRUSEL .poster-contact {
+  display: grid;
+  grid-template-columns: repeat(14,minmax(0,1fr));
+  align-items: start;
+  gap: 5px;
+}
+#CARRUSEL .poster-contact button {
+  width: 100%;
+  height: auto;
+  min-height: 44px;
+  aspect-ratio: 4/5;
+  display: block;
+  overflow: hidden;
+  background: #081824;
+  border-radius: 0;
+  opacity: .72;
+}
+#CARRUSEL .poster-contact button::before { content: none; }
+#CARRUSEL .poster-contact button:is(:hover,:focus-visible,[aria-pressed="true"]) { opacity: 1; }
+#CARRUSEL .poster-contact button[aria-pressed="true"] { outline: 2px solid #69e9eb; outline-offset: 1px; }
+#CARRUSEL .poster-contact button img { width: 100%; height: 100%; object-fit: contain; }
+#BLACK_VIDEOS { background: #06121c; padding-top: clamp(36px,4cqw,60px); }
+#BLACK_VIDEOS .scenehead {
+  display: grid;
+  grid-template-columns: 1fr .84fr;
+  column-gap: 5%;
+  align-items: end;
+}
+#BLACK_VIDEOS .scenehead .folio { grid-column: 1/-1; }
+#BLACK_VIDEOS .scenehead p { margin: 0; }
+#BLACK_VIDEOS .filmnotes { margin-top: 12px; }
+
+@media (min-width: 780px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    #BLACK_2025 .matte img {
+      animation: bf-paper-drift linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+  }
+  @keyframes bf-paper-drift {
+    from { transform: translateY(18px) rotate(1.8deg); }
+    to { transform: translateY(-15px) rotate(-1.8deg); }
+  }
+}
+
+@media (max-width: 770px) {
+  #BLACK_2025 { grid-template-columns: .82fr 1.18fr; }
+  #BLACK_2025 h2 { font-size: clamp(49px,8.8vw,68px); }
+  #BLACK_2025 .lead p { font-size: 14px; }
+  #BLACK_2025_VIDEO { grid-template-columns: 1.25fr repeat(3,minmax(0,1fr)); }
+  #BLACK_2025_VIDEO .film25head { margin-bottom: 0; }
+  #CARRUSEL .poster-contact { grid-template-columns: repeat(7,minmax(0,1fr)); gap: 8px; }
+  #CARRUSEL .weekdays { grid-template-columns: repeat(7,minmax(0,1fr)); gap: 3px; }
+  #CARRUSEL .weekdays button { text-align: center; }
+}
+@media (max-width: 540px) {
+  #BLACK_2025 { display: block; padding-top: 35px; }
+  #BLACK_2025 .lead { display: block; }
+  #BLACK_2025 h2 { max-width: none; font-size: clamp(43px,13vw,67px); }
+  #BLACK_2025 .lead p { max-width: 39ch; margin-top: 17px; }
+  #BLACK_2025 .matte { margin: 3px -10% -5px; }
+  #BLACK_2025 .assetline { display: block; margin-top: 4px; }
+  #BLACK_2025 .assetline span { margin-top: 4px; }
+  #BLACK_2025_VIDEO { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+  #BLACK_2025_VIDEO .film25head { grid-column: 1/-1; margin-bottom: 6px; }
+  #BLACK_2025_VIDEO .films25 figure:first-child,
+  #BLACK_2025_VIDEO .films25 figure:not(:first-child) { grid-column: auto; grid-row: auto; }
+  #BLACK_WEEK .lead h2 { font-size: clamp(40px,11vw,58px); }
+  #GUANTES_FORMATOS .threeparts { gap: 7px; }
+  #GUANTES_FORMATOS .threeparts img { max-height: none; }
+  #CARRUSEL .weekdays { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 3px; }
+  #CARRUSEL .weekdays button { flex: 1 0 20%; }
+  #CARRUSEL .poster-contact { gap: 6px 4px; margin-top: 6px; }
+  #BLACK_VIDEOS .scenehead { display: block; }
+  #BLACK_VIDEOS .scenehead p { margin-top: 13px; }
+}

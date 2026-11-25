@@ -1,0 +1,10 @@
+/* El plano original de FL003 contiene margen blanco alrededor de las solapas. */
+#PACKAGING_PROCESO .shipping-prepress > figure:first-child img {
+  transform: scale(1.14);
+  transform-origin: center;
+}
+
+#WHATSAPP .tarjetas {transform: perspective(1080px) rotateY(-16deg)}
+@media(max-width:650px) {
+  #WHATSAPP .tarjetas {transform: perspective(490px) rotateY(-15deg)}
+}

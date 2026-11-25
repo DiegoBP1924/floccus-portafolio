@@ -1,0 +1,47 @@
+/* Los dos calendarios comparten ejes desde el encabezado hasta los reversos. */
+#CALENDARIOS > .layout,
+#CALENDARIOS_PROCESO > .layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 3%;
+  align-items: start;
+}
+
+@media (min-width: 761px) {
+  #CALENDARIOS > .lead {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    column-gap: 3%;
+    row-gap: 0;
+  }
+  #CALENDARIOS > .lead > div { display: contents; }
+  #CALENDARIOS > .lead .folio { grid-column: 1 / -1; }
+  #CALENDARIOS > .lead h2 { font-size: clamp(42px, 6.4cqw, 90px); }
+}
+
+#CALENDARIOS > .layout figure:first-child { padding-bottom: 0; }
+#CALENDARIOS > .layout img {
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+
+#CALENDARIOS_PROCESO > .layout img {
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1.58;
+  object-fit: contain;
+  background: white;
+}
+
+/* El desplazamiento abre solo el hueco que ocupa el mes seleccionado. */
+#CALENDARIOS .monthly-track figure {
+  --month-offset: 1.65cqw;
+  transform: translate(-50%, -50%) translateX(calc(var(--slot) * var(--pitch) + var(--drag) + var(--month-offset)));
+}
+#CALENDARIOS .monthly-track [data-slot^="-"] { --month-offset: -1.65cqw; }
+#CALENDARIOS .monthly-track [data-slot="0"] { --month-offset: 0px; z-index: 1; }
+#CALENDARIOS .monthly-track [data-slot="0"] img { transform: scale(1.24); }
+#CALENDARIOS .monthly-track figcaption { margin-top: clamp(11px, 2cqw, 15px); }
+
+/* Se amplía la tinta dentro del espacio del plano sin mover el volumen adyacente. */
+#PACKAGING_PROCESO .shipping-prepress > figure:first-child a { overflow: clip; }
+#PACKAGING_PROCESO .shipping-prepress > figure:first-child img { transform: scale(1.29); }

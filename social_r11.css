@@ -1,0 +1,53 @@
+/* El calendario se recorre dentro de la pantalla. Los controles pertenecen al portafolio. */
+#ADVIENTO .adventfeed {
+  width:100%;max-width:355px;padding:0;background:transparent;
+  color:#173e4b;box-shadow:none;
+}
+#ADVIENTO .profilebox {
+  width:min(100%,clamp(226px,22.2cqw,300px));max-width:none;
+  aspect-ratio:9/19.4;margin-inline:auto;
+  display:grid;grid-template-rows:21px auto auto auto minmax(0,1fr) 16px;
+  border:5px solid #101114;border-radius:clamp(28px,2.6cqw,38px);
+  background:#121417;color:#f7f7f7;overflow:hidden;
+  box-shadow:0 0 0 1px #76777a,0 18px 28px -16px rgb(29 55 59/.4);
+}
+#ADVIENTO .profilebox::before,#ADVIENTO .profilebox::after {
+  content:"";justify-self:center;align-self:center;border-radius:99px;
+}
+#ADVIENTO .profilebox::before {width:22%;height:11px;background:#050505}
+#ADVIENTO .profilebox::after {width:29%;height:3px;background:#e2e2e4}
+#ADVIENTO .profiletop {padding:5px 12px 8px}
+#ADVIENTO .profiletop b {font-size:16px}
+#ADVIENTO .profilebio {padding:9px 12px}
+#ADVIENTO .feedscroll {height:100%;min-height:0;aspect-ratio:auto;scrollbar-width:none}
+#ADVIENTO .feedscroll::-webkit-scrollbar {display:none}
+#ADVIENTO .adventfeed .dayranges,#ADVIENTO .adventfeed .note {max-width:300px}
+#ADVIENTO .adventfeed .note {color:#36555f;line-height:1.48}
+#ADVIENTO .dayranges button {min-height:44px}
+
+/* Se recuperan las dos columnas de la edición anterior. Cada arte ocupa su caja. */
+#CAMPANA_8_MARZO .lead h2 {
+  font-size:clamp(37px,5.25cqw,75px);line-height:1.06;letter-spacing:-.052em;
+  max-width:15ch;text-wrap:balance;
+}
+#CAMPANA_8_MARZO .lead p,#CAMPANA_8_MARZO .marchdetail p {line-height:1.5}
+#CAMPANA_8_MARZO .marchleft>figure {width:100%;margin-inline:0}
+#CAMPANA_8_MARZO .marchfilm {width:100%;outline:0;padding:0;margin:0}
+#CAMPANA_8_MARZO .marchfilm video {outline:0}
+@media (min-width:820px) {
+  #CAMPANA_8_MARZO {padding:4.4% var(--gutter)}
+  #CAMPANA_8_MARZO .lead {margin-inline:0;grid-template-columns:1fr .86fr}
+  #CAMPANA_8_MARZO .marchboard {
+    padding:0;grid-template-columns:minmax(0,1.8fr) minmax(0,.65fr);gap:4%;align-items:center;
+  }
+  #CAMPANA_8_MARZO .marchdetail {
+    grid-template-columns:.8fr 1fr;gap:7%;padding-top:3%;margin-inline:0;
+  }
+  #CAMPANA_8_MARZO .marchdetail figure {max-width:245px}
+  #CAMPANA_8_MARZO .marchfilm {max-width:290px;align-self:center;justify-self:center}
+}
+@media (max-width:540px) {
+  #ADVIENTO .adventfeed .dayranges,#ADVIENTO .adventfeed .note {max-width:245px}
+  #CAMPANA_8_MARZO .lead h2 {max-width:17ch}
+  #CAMPANA_8_MARZO .marchdetail figure {max-width:154px}
+}

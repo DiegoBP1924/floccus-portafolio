@@ -1,0 +1,49 @@
+#BLACK_2025 {
+  background:
+    radial-gradient(ellipse 46% 49% at 73% 41%, #85344d9c, transparent 100%),
+    linear-gradient(180deg, #281422, #341b2c 48%, #291523);
+}
+#BLACK_2025_VIDEO {
+  background:
+    radial-gradient(ellipse 49% 32% at 50% 65%, #68263f80, transparent 100%),
+    linear-gradient(180deg, #291523, #22121e 42%, #140d15);
+}
+#EMAIL_CONTEXTO {
+  background:
+    radial-gradient(ellipse 37% 43% at 73% 53%, #153a4c, transparent 100%),
+    linear-gradient(180deg, #040d16, #0c2130 75%, #0a1e2b);
+}
+#EMAIL_CONTEXTO::before {content:none}
+#FORMATOS {box-shadow:inset 0 -2px #040d16}
+
+#EVOLUCION .edition p {
+  margin-top:.5em;
+  color:#c9dce4;
+  font-size:clamp(12px,1.06cqw,15px);
+  line-height:1.4;
+  max-width:29ch;
+}
+#EVOLUCION .stack img {object-position:left center}
+#EVOLUCION .stack a {filter:drop-shadow(0 9px 10px #010715a6)}
+#EVOLUCION .stack a:focus-visible {z-index:8}
+#EVOLUCION .mes-junio-2025 .stack a:last-child {left:20%;width:82%}
+#EVOLUCION .mes-noviembre-2026 .stack a:last-child {left:27%}
+
+#CARRUSEL .screenart {background:#0b1016}
+#CARRUSEL #cartel {display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain}
+#CARRUSEL .screenart .postactions {height:50px}
+#CARRUSEL .bw-feed-caption {padding:5px 18px;color:#eef1f3;font:17px/1.25 Arial,sans-serif}
+#CARRUSEL .bw-feed-caption strong {margin-right:.48em}
+#CARRUSEL .bw-source {display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+#CARRUSEL .bw-open {display:inline-block;padding:9px 0;color:#b7e7e8;font-size:clamp(12px,1.1cqw,15px)}
+#CARRUSEL .poster-contact {grid-template-columns:repeat(13,minmax(0,1fr))}
+#CARRUSEL .weekdays {display:grid;grid-template-columns:2fr 2fr 3fr 2fr 2fr 2fr}
+@media(max-width:770px) {
+  #CARRUSEL .poster-contact {grid-template-columns:repeat(7,minmax(0,1fr))}
+  #CARRUSEL .weekdays {grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media(max-width:470px) {
+  #CARRUSEL .weekdays button {font-size:12px;min-height:44px}
+  #CARRUSEL .bw-source {display:block}
+  #CARRUSEL .bw-source small {display:block}
+}
