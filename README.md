@@ -1,10 +1,10 @@
-# Floccus — Portafolio de Diego Bello
+# Floccus — Diego Bello Portfolio
 
-Portafolio personal de diseño gráfico y dirección de arte para Floccus (versiones en español e inglés).
+Personal graphic design and art direction portfolio for Floccus (English default + Spanish version with live `EN | ES` switcher).
 
-- Español: `index.html`
-- English: `en.html`
+- English (default): `index.html` (also mirrored at `en.html`)
+- Español: `es.html`
 
-Sitio estático con recursos locales. Las piezas se presentan como muestra profesional; no es la web corporativa de Floccus.
+Static site with local assets. Pieces are shown as a professional portfolio; this is not Floccus’s corporate website.
 
-Todos los derechos de las piezas y marcas pertenecen a sus respectivos titulares.
+All rights to the artworks and brands belong to their respective owners.

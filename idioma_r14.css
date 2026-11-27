@@ -1,0 +1,8 @@
+/* Selector bilingüe EN / ES · alineado con el dock de lectura */
+.lang-switch{position:fixed;z-index:46;top:max(12px,env(safe-area-inset-top));right:max(12px,calc((100vw - 1400px)/2 + 18px));display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid #ffffff50;border-radius:5px;background:#0e2632f2;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 3px 16px #06162230;font:600 12px/1 Montserrat,Arial,sans-serif;letter-spacing:.05em}
+.lang-switch a,.lang-switch span{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:30px;padding:0 10px;border-radius:3px;text-decoration:none}
+.lang-switch span[aria-current="true"]{background:#48d1dd;color:#08202c}
+.lang-switch a{color:#e4ebec;transition:background .16s ease,color .16s ease}
+.lang-switch a:hover,.lang-switch a:focus-visible{background:#214859;color:#fff;outline:none}
+@media(max-width:540px){.lang-switch{top:8px;right:8px}.lang-switch a,.lang-switch span{min-width:32px;min-height:28px;padding:0 9px;font-size:11px}}
+@media print{.lang-switch{display:none!important}}
